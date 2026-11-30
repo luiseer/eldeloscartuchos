@@ -41,6 +41,8 @@ Si cambia algo, actualízalo en todos los lugares:
 | WhatsApp `5215525030663` | todos los enlaces `wa.me` de `index.html` |
 | Horario L–V 9:00–18:00 | ticket del hero, sección "El local", footer, JSON-LD y `OPEN`/`CLOSE` en `main.js` |
 | Dirección y coordenadas | sección "El local", ticket, footer y JSON-LD |
+| Reseñas (testimonios) | sección `#opiniones`; copiar un `<li class="review">` y pegar el enlace "Compartir" de la reseña en Google |
+| Redes sociales | `.contact__social`, `.footer__social` y `sameAs` del JSON-LD (Facebook y TikTok pendientes) |
 
 ## Desarrollo
 
